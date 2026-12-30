@@ -1,0 +1,5 @@
+python-dotenv==1.0.1
+# Optional for real data feeds (paper mode only):
+# ccxt==4.4.0
+# pandas==2.2.2
+# numpy==1.26.4
